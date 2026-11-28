@@ -102,6 +102,8 @@ BASE_CSS = '''
       --calc-badge-text: #92400e;
       --theory-badge-bg: {THEORY_BG};
       --theory-badge-text: {THEORY_TEXT};
+      --option-hover-border: {OPTION_HOVER_BORDER};
+      --option-hover-bg: {OPTION_HOVER_BG};
       --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
       --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
       --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
@@ -136,6 +138,8 @@ BASE_CSS = '''
       --calc-badge-text: #fcd34d;
       --theory-badge-bg: {DARK_THEORY_BG};
       --theory-badge-text: {DARK_THEORY_TEXT};
+      --option-hover-border: {DARK_OPTION_HOVER_BORDER};
+      --option-hover-bg: {DARK_OPTION_HOVER_BG};
     }
 
     *, *::before, *::after {
@@ -861,8 +865,8 @@ BASE_CSS = '''
       box-sizing: border-box;
     }
     .option-btn:hover:not(:disabled) {
-      border-color: var(--primary);
-      background: var(--primary-light);
+      border-color: var(--option-hover-border);
+      background: var(--option-hover-bg);
     }
     .option-letter {
       width: 26px;
@@ -1237,6 +1241,10 @@ def generate_page(config):
     css = css.replace('{DARK_PRIMARY_TEXT}', config['dark_primary_text'])
     css = css.replace('{DARK_THEORY_BG}', config['dark_theory_bg'])
     css = css.replace('{DARK_THEORY_TEXT}', config['dark_theory_text'])
+    css = css.replace('{OPTION_HOVER_BORDER}', config.get('option_hover_border', config['primary']))
+    css = css.replace('{OPTION_HOVER_BG}', config.get('option_hover_bg', config['primary_light']))
+    css = css.replace('{DARK_OPTION_HOVER_BORDER}', config.get('dark_option_hover_border', config['dark_primary']))
+    css = css.replace('{DARK_OPTION_HOVER_BG}', config.get('dark_option_hover_bg', config['dark_primary_light']))
 
     # Build dropdown menu items
     subjects = [
@@ -2548,6 +2556,10 @@ ml_config = {
     "dark_primary_text": "#fdba74",
     "dark_theory_bg": "#431407",
     "dark_theory_text": "#fdba74",
+    "option_hover_border": "var(--border-subtle)",
+    "option_hover_bg": "var(--bg-subtle)",
+    "dark_option_hover_border": "var(--border-subtle)",
+    "dark_option_hover_bg": "var(--bg-subtle)",
     "topics": ml_topics,
     "topic_info": ml_topic_info,
     "mcqs": ml_mcqs,

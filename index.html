@@ -43,6 +43,8 @@
       --calc-badge-text: #92400e;
       --theory-badge-bg: #e0e7ff;
       --theory-badge-text: #3730a3;
+      --option-hover-border: #2563eb;
+      --option-hover-bg: #eff6ff;
       --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
       --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
       --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
@@ -77,6 +79,8 @@
       --calc-badge-text: #fcd34d;
       --theory-badge-bg: #1e1b4b;
       --theory-badge-text: #a5b4fc;
+      --option-hover-border: #3b82f6;
+      --option-hover-bg: #1e293b;
     }
 
     *, *::before, *::after {
@@ -802,8 +806,8 @@
       box-sizing: border-box;
     }
     .option-btn:hover:not(:disabled) {
-      border-color: var(--primary);
-      background: var(--primary-light);
+      border-color: var(--option-hover-border);
+      background: var(--option-hover-bg);
     }
     .option-letter {
       width: 26px;
