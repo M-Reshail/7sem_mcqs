@@ -1328,7 +1328,7 @@ def generate_page(config):
           <button class="btn-filter-pill" data-filter="bookmarked">⭐ Starred</button>'''
     elif code == 'ML':
         filter_pills_html = '''          <button class="btn-filter-pill active" data-filter="all">All (200)</button>
-          <button class="btn-filter-pill" data-filter="calc">🧮 Numerical (61)</button>
+          <button class="btn-filter-pill" data-filter="calc">🧮 Calculations (61)</button>
           <button class="btn-filter-pill" data-filter="theory">📖 Theory (139)</button>
           <button class="btn-filter-pill" data-filter="unsolved">Unsolved</button>
           <button class="btn-filter-pill" data-filter="wrong">Incorrect</button>
@@ -1341,7 +1341,7 @@ def generate_page(config):
           <button class="btn-filter-pill" data-filter="correct">Correct</button>
           <button class="btn-filter-pill" data-filter="bookmarked">⭐ Starred</button>'''
 
-    type_label_js = "q.type === 'calculation' ? '🧮 Numerical' : '📖 Conceptual'" if code == 'ANN' else ("q.type === 'calculation' ? '🧮 Numerical' : '📖 Theory'" if code == 'ML' else ("q.type === 'calculation' ? '🧮 Calc' : '📖 Theory'" if code == 'DV' else f"'{code}'"))
+    type_label_js = "q.type === 'calculation' ? '🧮 Numerical' : '📖 Conceptual'" if code == 'ANN' else ("'ML'" if code == 'ML' else ("q.type === 'calculation' ? '🧮 Calc' : '📖 Theory'" if code == 'DV' else f"'{code}'"))
 
     page_html = f'''<!DOCTYPE html>
 <html lang="en">

@@ -1311,7 +1311,7 @@
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
           <button class="btn-filter-pill active" data-filter="all">All (200)</button>
-          <button class="btn-filter-pill" data-filter="calc">🧮 Numerical (61)</button>
+          <button class="btn-filter-pill" data-filter="calc">🧮 Calculations (61)</button>
           <button class="btn-filter-pill" data-filter="theory">📖 Theory (139)</button>
           <button class="btn-filter-pill" data-filter="unsolved">Unsolved</button>
           <button class="btn-filter-pill" data-filter="wrong">Incorrect</button>
@@ -1774,7 +1774,7 @@
       // Type Badge
       const typePill = document.createElement('span');
       typePill.className = `type-pill ${q.type || 'theory'}`;
-      typePill.textContent = q.type === 'calculation' ? '🧮 Numerical' : '📖 Theory';
+      typePill.textContent = 'ML';
       leftTop.appendChild(typePill);
 
       // Right Badges
