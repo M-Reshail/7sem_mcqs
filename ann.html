@@ -879,6 +879,7 @@
       word-break: break-word;
       overflow-wrap: anywhere;
       padding-left: 0.1rem;
+      white-space: pre-line;
     }
 
     /* Focus Mode Container */
@@ -1881,7 +1882,11 @@
         const footer = document.createElement('div');
         footer.className = 'card-footer';
 
-        const solText = q.calculation || q.explanation;
+        const solText = (q.formula && q.calculation)
+          ? `📐 Formula: ${q.formula}
+🔢 Calculation:
+${q.calculation}`
+          : (q.calculation || q.explanation || '');
 
         if (isRevision) {
           const msg = document.createElement('div');

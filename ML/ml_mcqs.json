@@ -3,7 +3,7 @@
     "id": 1,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which statement best describes machine learning?",
     "options": {
       "A": "A computer follows rules typed by a coder",
@@ -17,7 +17,7 @@
     "id": 2,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In traditional programming we give data and rules to get answers. In machine learning we give:",
     "options": {
       "A": "Data and answers, and get the rules",
@@ -31,7 +31,7 @@
     "id": 3,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which of these tasks is regression?",
     "options": {
       "A": "Sorting X-rays as normal or not",
@@ -45,7 +45,7 @@
     "id": 4,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which of these tasks is classification?",
     "options": {
       "A": "Predicting a house price in rupees",
@@ -59,7 +59,7 @@
     "id": 5,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Grouping 10,000 songs into styles without any genre tags is an example of:",
     "options": {
       "A": "Unsupervised learning",
@@ -73,7 +73,7 @@
     "id": 6,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A robot vacuum learns to avoid furniture because it gets a penalty each time it bumps into something. This is:",
     "options": {
       "A": "Unsupervised learning",
@@ -87,7 +87,7 @@
     "id": 7,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Why do we keep a separate test set?",
     "options": {
       "A": "To give the model more practice data",
@@ -101,7 +101,7 @@
     "id": 8,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A model scores very well on its training data but fails on new data. This problem is called:",
     "options": {
       "A": "Clustering",
@@ -115,7 +115,7 @@
     "id": 9,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which Python library is best known for fast maths on arrays of numbers?",
     "options": {
       "A": "NumPy",
@@ -129,7 +129,7 @@
     "id": 10,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which Python library is mainly used to load and organise data tables such as CSV files?",
     "options": {
       "A": "scikit-learn",
@@ -143,7 +143,7 @@
     "id": 11,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "What is the mean of 40, 55, 60, 60, 85?",
     "options": {
       "A": "85",
@@ -151,13 +151,16 @@
       "C": "55",
       "D": "300"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "Mean (μ) = (Σ x) / n",
+    "calculation": "(40 + 55 + 60 + 60 + 85) / 5 = 300 / 5 = 60",
+    "explanation": "📐 Formula: Mean (μ) = (Σ x) / n\n🔢 Calculation:\n(40 + 55 + 60 + 60 + 85) / 5 = 300 / 5 = 60"
   },
   {
     "id": 12,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "What is the median of 40, 55, 60, 85?",
     "options": {
       "A": "60",
@@ -165,13 +168,16 @@
       "C": "47.5",
       "D": "57.5"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Median = (x_(n/2) + x_(n/2 + 1)) / 2 for an even dataset",
+    "calculation": "Ordered dataset: [40, 55, 60, 85]. Middle two numbers are 55 and 60.\nMedian = (55 + 60) / 2 = 115 / 2 = 57.5",
+    "explanation": "📐 Formula: Median = (x_(n/2) + x_(n/2 + 1)) / 2 for an even dataset\n🔢 Calculation:\nOrdered dataset: [40, 55, 60, 85]. Middle two numbers are 55 and 60.\nMedian = (55 + 60) / 2 = 115 / 2 = 57.5"
   },
   {
     "id": 13,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which chart is best for showing the relationship between study hours and marks?",
     "options": {
       "A": "Pie chart",
@@ -185,7 +191,7 @@
     "id": 14,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Standard deviation is the:",
     "options": {
       "A": "Middle value after sorting",
@@ -199,7 +205,7 @@
     "id": 15,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "On a fair dice, what is the probability of rolling a number greater than 4?",
     "options": {
       "A": "1/3",
@@ -207,13 +213,16 @@
       "C": "2/3",
       "D": "1/2"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "P(Event) = Number of Favorable Outcomes / Total Outcomes",
+    "calculation": "Sample space on a 6-sided dice = {1, 2, 3, 4, 5, 6} (6 total outcomes).\nNumbers greater than 4 are {5, 6} (2 outcomes).\nP(X > 4) = 2 / 6 = 1/3",
+    "explanation": "📐 Formula: P(Event) = Number of Favorable Outcomes / Total Outcomes\n🔢 Calculation:\nSample space on a 6-sided dice = {1, 2, 3, 4, 5, 6} (6 total outcomes).\nNumbers greater than 4 are {5, 6} (2 outcomes).\nP(X > 4) = 2 / 6 = 1/3"
   },
   {
     "id": 16,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In Bayes' theorem, the belief before seeing any evidence is called the:",
     "options": {
       "A": "Prior",
@@ -227,7 +236,7 @@
     "id": 17,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In the line y_hat = w * x + b, the value w is called the:",
     "options": {
       "A": "Learning rate",
@@ -241,7 +250,7 @@
     "id": 18,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The model is marks = 5 * hours + 30. What are the predicted marks for 4 hours of study?",
     "options": {
       "A": "20",
@@ -249,13 +258,16 @@
       "C": "50",
       "D": "35"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "marks = 5 * hours + 30 (Linear Regression Model)",
+    "calculation": "Substitute hours = 4:\nmarks = 5 * (4) + 30 = 20 + 30 = 50",
+    "explanation": "📐 Formula: marks = 5 * hours + 30 (Linear Regression Model)\n🔢 Calculation:\nSubstitute hours = 4:\nmarks = 5 * (4) + 30 = 20 + 30 = 50"
   },
   {
     "id": 19,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In linear regression, the error (residual) of one point is:",
     "options": {
       "A": "The weight times the input value",
@@ -269,7 +281,7 @@
     "id": 20,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Three errors are -5, 0 and 10. What is the Mean Squared Error (MSE)?",
     "options": {
       "A": "41.7",
@@ -277,13 +289,16 @@
       "C": "5",
       "D": "1.7"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "MSE = (1 / n) * Σ (error_i)^2",
+    "calculation": "Errors = [-5, 0, 10]\nSquared errors = [(-5)^2, 0^2, 10^2] = [25, 0, 100]\nSum = 25 + 0 + 100 = 125\nMSE = 125 / 3 ≈ 41.67 (Option A: 41.7)",
+    "explanation": "📐 Formula: MSE = (1 / n) * Σ (error_i)^2\n🔢 Calculation:\nErrors = [-5, 0, 10]\nSquared errors = [(-5)^2, 0^2, 10^2] = [25, 0, 100]\nSum = 25 + 0 + 100 = 125\nMSE = 125 / 3 ≈ 41.67 (Option A: 41.7)"
   },
   {
     "id": 21,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Gradient descent is best described as:",
     "options": {
       "A": "Stepping downhill on the cost again and again",
@@ -297,7 +312,7 @@
     "id": 22,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Using w_new = w_old - alpha * gradient, with w_old = 8, gradient = 6 and alpha = 0.1, what is w_new?",
     "options": {
       "A": "8.6",
@@ -305,13 +320,16 @@
       "C": "2.0",
       "D": "7.4"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "w_new = w_old - α * gradient (Gradient Descent Update Rule)",
+    "calculation": "Given: w_old = 8, gradient = 6, learning rate α = 0.1\nw_new = 8 - (0.1 * 6) = 8 - 0.6 = 7.4",
+    "explanation": "📐 Formula: w_new = w_old - α * gradient (Gradient Descent Update Rule)\n🔢 Calculation:\nGiven: w_old = 8, gradient = 6, learning rate α = 0.1\nw_new = 8 - (0.1 * 6) = 8 - 0.6 = 7.4"
   },
   {
     "id": 23,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The cost goes up after every step of gradient descent. What should you change?",
     "options": {
       "A": "Make the learning rate larger",
@@ -325,7 +343,7 @@
     "id": 24,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "One full pass through the whole training set is called:",
     "options": {
       "A": "A feature",
@@ -339,7 +357,7 @@
     "id": 25,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "What is the degree of y = 3 + 2x + 5x^2 + x^3?",
     "options": {
       "A": "3",
@@ -347,13 +365,16 @@
       "C": "4",
       "D": "5"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Degree of a Polynomial = Highest exponent of the variable x",
+    "calculation": "In y = 3 + 2x^1 + 5x^2 + x^3, the exponents of x are 0, 1, 2, and 3.\nThe highest exponent is 3, so degree = 3.",
+    "explanation": "📐 Formula: Degree of a Polynomial = Highest exponent of the variable x\n🔢 Calculation:\nIn y = 3 + 2x^1 + 5x^2 + x^3, the exponents of x are 0, 1, 2, and 3.\nThe highest exponent is 3, so degree = 3."
   },
   {
     "id": 26,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "For y = 1 + 2x + x^2, what is y when x = 2?",
     "options": {
       "A": "5",
@@ -361,13 +382,16 @@
       "C": "7",
       "D": "9"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "y = 1 + 2x + x^2 (Polynomial Evaluation)",
+    "calculation": "Substitute x = 2:\ny = 1 + 2(2) + (2)^2 = 1 + 4 + 4 = 9",
+    "explanation": "📐 Formula: y = 1 + 2x + x^2 (Polynomial Evaluation)\n🔢 Calculation:\nSubstitute x = 2:\ny = 1 + 2(2) + (2)^2 = 1 + 4 + 4 = 9"
   },
   {
     "id": 27,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Underfitting means that the model:",
     "options": {
       "A": "Has the lowest test error",
@@ -381,7 +405,7 @@
     "id": 28,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which result is a typical sign of overfitting?",
     "options": {
       "A": "High training error, low test error",
@@ -395,7 +419,7 @@
     "id": 29,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "A model has a training MSE of 5 and a test MSE of 80. What is the most likely problem?",
     "options": {
       "A": "No problem",
@@ -403,13 +427,16 @@
       "C": "Good fit",
       "D": "Overfitting"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Generalization Gap = Test MSE - Training MSE",
+    "calculation": "Training MSE = 5 (very low error on seen data)\nTest MSE = 80 (very high error on unseen data)\nA low training error paired with a huge test error is the hallmark of Overfitting.",
+    "explanation": "📐 Formula: Generalization Gap = Test MSE - Training MSE\n🔢 Calculation:\nTraining MSE = 5 (very low error on seen data)\nTest MSE = 80 (very high error on unseen data)\nA low training error paired with a huge test error is the hallmark of Overfitting."
   },
   {
     "id": 30,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Bias is the error that comes from:",
     "options": {
       "A": "Being too sensitive to the training data",
@@ -423,7 +450,7 @@
     "id": 31,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "High variance means that:",
     "options": {
       "A": "The model predicts one value for all rows",
@@ -437,7 +464,7 @@
     "id": 32,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which action usually helps to reduce overfitting?",
     "options": {
       "A": "Removing the test set entirely",
@@ -451,7 +478,7 @@
     "id": 33,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Regularization adds which extra term to the cost?",
     "options": {
       "A": "A reward for large weights",
@@ -465,7 +492,7 @@
     "id": 34,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A very large lambda usually causes:",
     "options": {
       "A": "Underfitting",
@@ -479,7 +506,7 @@
     "id": 35,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The Ridge (L2) penalty is the:",
     "options": {
       "A": "Sum of the squared weights",
@@ -493,7 +520,7 @@
     "id": 36,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The Lasso (L1) penalty is the:",
     "options": {
       "A": "Count of non-zero weights",
@@ -507,7 +534,7 @@
     "id": 37,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The weights are 3 and -4. What is the Ridge penalty (before multiplying by lambda)?",
     "options": {
       "A": "7",
@@ -515,13 +542,16 @@
       "C": "-1",
       "D": "5"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "Ridge Penalty (L2) = Σ (w_i)^2 = w_1^2 + w_2^2",
+    "calculation": "Weights = [3, -4]\nRidge penalty = 3^2 + (-4)^2 = 9 + 16 = 25",
+    "explanation": "📐 Formula: Ridge Penalty (L2) = Σ (w_i)^2 = w_1^2 + w_2^2\n🔢 Calculation:\nWeights = [3, -4]\nRidge penalty = 3^2 + (-4)^2 = 9 + 16 = 25"
   },
   {
     "id": 38,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which method can set some weights to exactly zero?",
     "options": {
       "A": "Batch gradient descent",
@@ -535,7 +565,7 @@
     "id": 39,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The value of lambda should be chosen using the:",
     "options": {
       "A": "Training labels only",
@@ -549,7 +579,7 @@
     "id": 40,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which formula is used for standardization (scaling) of a feature x?",
     "options": {
       "A": "(x - mean) / std",
@@ -563,7 +593,7 @@
     "id": 41,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The output of the sigmoid function is always:",
     "options": {
       "A": "Between 0 and 100",
@@ -577,7 +607,7 @@
     "id": 42,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "What is the value of sigmoid(0)?",
     "options": {
       "A": "1",
@@ -585,13 +615,16 @@
       "C": "2",
       "D": "0"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "σ(z) = 1 / (1 + e^(-z)) (Sigmoid Function)",
+    "calculation": "For z = 0:\nσ(0) = 1 / (1 + e^(-0)) = 1 / (1 + 1) = 1 / 2 = 0.5",
+    "explanation": "📐 Formula: σ(z) = 1 / (1 + e^(-z)) (Sigmoid Function)\n🔢 Calculation:\nFor z = 0:\nσ(0) = 1 / (1 + e^(-0)) = 1 / (1 + 1) = 1 / 2 = 0.5"
   },
   {
     "id": 43,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The model is z = 1.5 * hours - 6. What is z for a student who studied 5 hours?",
     "options": {
       "A": "-1.5",
@@ -599,13 +632,16 @@
       "C": "1.5",
       "D": "13.5"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "z = 1.5 * hours - 6 (Logit Linear Combination)",
+    "calculation": "Substitute hours = 5:\nz = 1.5 * (5) - 6 = 7.5 - 6 = 1.5",
+    "explanation": "📐 Formula: z = 1.5 * hours - 6 (Logit Linear Combination)\n🔢 Calculation:\nSubstitute hours = 5:\nz = 1.5 * (5) - 6 = 7.5 - 6 = 1.5"
   },
   {
     "id": 44,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In logistic regression, the decision boundary is where:",
     "options": {
       "A": "z equals 0.5",
@@ -619,7 +655,7 @@
     "id": 45,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The model is z = 2 * hours - 8. At how many hours is the decision boundary?",
     "options": {
       "A": "2",
@@ -627,13 +663,16 @@
       "C": "8",
       "D": "6"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "Decision Boundary occurs where z = 0 (Probability = 0.5)",
+    "calculation": "Set z = 0 in z = 2 * hours - 8:\n2 * hours - 8 = 0\n2 * hours = 8  =>  hours = 8 / 2 = 4",
+    "explanation": "📐 Formula: Decision Boundary occurs where z = 0 (Probability = 0.5)\n🔢 Calculation:\nSet z = 0 in z = 2 * hours - 8:\n2 * hours - 8 = 0\n2 * hours = 8  =>  hours = 8 / 2 = 4"
   },
   {
     "id": 46,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which loss function is used to train logistic regression?",
     "options": {
       "A": "Mean squared error",
@@ -647,7 +686,7 @@
     "id": 47,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "A model says an email is 95% spam, but the email is normal. The log-loss for this email is:",
     "options": {
       "A": "Small",
@@ -655,13 +694,16 @@
       "C": "Negative",
       "D": "Large"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Log-Loss = -[y * log(p) + (1 - y) * log(1 - p)]",
+    "calculation": "True label y = 0 (normal), predicted p = 0.95 (spam).\nLoss = -log(1 - 0.95) = -log(0.05) ≈ 2.996.\nPenalizing a confident wrong prediction produces a Large loss.",
+    "explanation": "📐 Formula: Log-Loss = -[y * log(p) + (1 - y) * log(1 - p)]\n🔢 Calculation:\nTrue label y = 0 (normal), predicted p = 0.95 (spam).\nLoss = -log(1 - 0.95) = -log(0.05) ≈ 2.996.\nPenalizing a confident wrong prediction produces a Large loss."
   },
   {
     "id": 48,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "In softmax, the probabilities of all classes:",
     "options": {
       "A": "Are always 0.5 each",
@@ -669,13 +711,16 @@
       "C": "Can be negative numbers",
       "D": "Add up to the class count"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "Σ P(y = c | x) = Σ [e^(z_c) / Σ e^(z_j)] = 1",
+    "calculation": "The Softmax function exponentiates inputs and divides by the total sum, guaranteeing that all class probabilities are strictly positive and always sum up to exactly 1.",
+    "explanation": "📐 Formula: Σ P(y = c | x) = Σ [e^(z_c) / Σ e^(z_j)] = 1\n🔢 Calculation:\nThe Softmax function exponentiates inputs and divides by the total sum, guaranteeing that all class probabilities are strictly positive and always sum up to exactly 1."
   },
   {
     "id": 49,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The first question at the top of a decision tree is called the:",
     "options": {
       "A": "Split",
@@ -689,7 +734,7 @@
     "id": 50,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "CART is called 'greedy' because:",
     "options": {
       "A": "It picks the best split at each step",
@@ -703,7 +748,7 @@
     "id": 51,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "A group has 4 'Play' and 4 'Don't play' days. What is its Gini impurity?",
     "options": {
       "A": "0.25",
@@ -711,13 +756,16 @@
       "C": "0.5",
       "D": "1"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Gini Impurity = 1 - Σ (p_i)^2",
+    "calculation": "Total = 4 + 4 = 8 days.\np(Play) = 4/8 = 0.5, p(Don't) = 4/8 = 0.5\nGini = 1 - (0.5^2 + 0.5^2) = 1 - (0.25 + 0.25) = 1 - 0.5 = 0.5",
+    "explanation": "📐 Formula: Gini Impurity = 1 - Σ (p_i)^2\n🔢 Calculation:\nTotal = 4 + 4 = 8 days.\np(Play) = 4/8 = 0.5, p(Don't) = 4/8 = 0.5\nGini = 1 - (0.5^2 + 0.5^2) = 1 - (0.25 + 0.25) = 1 - 0.5 = 0.5"
   },
   {
     "id": 52,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "A group has 6 'Yes' and 2 'No'. What is its Gini impurity?",
     "options": {
       "A": "0.375",
@@ -725,13 +773,16 @@
       "C": "0.25",
       "D": "0.5"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Gini Impurity = 1 - Σ (p_i)^2",
+    "calculation": "Total = 6 + 2 = 8 items.\np(Yes) = 6/8 = 0.75, p(No) = 2/8 = 0.25\nGini = 1 - (0.75^2 + 0.25^2) = 1 - (0.5625 + 0.0625) = 1 - 0.625 = 0.375",
+    "explanation": "📐 Formula: Gini Impurity = 1 - Σ (p_i)^2\n🔢 Calculation:\nTotal = 6 + 2 = 8 items.\np(Yes) = 6/8 = 0.75, p(No) = 2/8 = 0.25\nGini = 1 - (0.75^2 + 0.25^2) = 1 - (0.5625 + 0.0625) = 1 - 0.625 = 0.375"
   },
   {
     "id": 53,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Information gain is equal to:",
     "options": {
       "A": "Gini of the root plus Gini of every leaf",
@@ -745,7 +796,7 @@
     "id": 54,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Split A has an information gain of 0.1 and split B has 0.6. Which split does the tree choose?",
     "options": {
       "A": "Both equally",
@@ -753,13 +804,16 @@
       "C": "Neither split",
       "D": "Split B"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Best Split = argmax(Information Gain)",
+    "calculation": "Information Gain(A) = 0.1 vs Information Gain(B) = 0.6.\nSince 0.6 > 0.1, Split B reduces more uncertainty and is chosen.",
+    "explanation": "📐 Formula: Best Split = argmax(Information Gain)\n🔢 Calculation:\nInformation Gain(A) = 0.1 vs Information Gain(B) = 0.6.\nSince 0.6 > 0.1, Split B reduces more uncertainty and is chosen."
   },
   {
     "id": 55,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A very deep tree gets 100% training accuracy but 65% test accuracy. This is:",
     "options": {
       "A": "Overfitting",
@@ -773,7 +827,7 @@
     "id": 56,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Post-pruning a decision tree means:",
     "options": {
       "A": "Add more branches below every leaf",
@@ -787,7 +841,7 @@
     "id": 57,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In Naive Bayes, score(class) = P(class) * P(features | class). The term P(class) is called the:",
     "options": {
       "A": "Likelihood",
@@ -801,7 +855,7 @@
     "id": 58,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Naive Bayes is called 'naive' because it assumes:",
     "options": {
       "A": "Every feature has the same value",
@@ -815,7 +869,7 @@
     "id": 59,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "P(spam) = 0.4, P(free | spam) = 0.3 and P(win | spam) = 0.2. What is the spam score for an email with 'free' and 'win'?",
     "options": {
       "A": "0.9",
@@ -823,13 +877,16 @@
       "C": "0.024",
       "D": "0.24"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Score(spam) = P(spam) * P(free | spam) * P(win | spam)",
+    "calculation": "Given: P(spam) = 0.4, P(free | spam) = 0.3, P(win | spam) = 0.2\nScore = 0.4 * 0.3 * 0.2 = 0.12 * 0.2 = 0.024",
+    "explanation": "📐 Formula: Score(spam) = P(spam) * P(free | spam) * P(win | spam)\n🔢 Calculation:\nGiven: P(spam) = 0.4, P(free | spam) = 0.3, P(win | spam) = 0.2\nScore = 0.4 * 0.3 * 0.2 = 0.12 * 0.2 = 0.024"
   },
   {
     "id": 60,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "k-NN is called a 'lazy learner' because:",
     "options": {
       "A": "It skips the prediction step",
@@ -843,7 +900,7 @@
     "id": 61,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "With k = 3, the nearest neighbours are Cat, Dog and Cat. What does k-NN predict?",
     "options": {
       "A": "Dog",
@@ -851,13 +908,16 @@
       "C": "A tie",
       "D": "Bird"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "k-NN Classification = Majority Vote among k nearest neighbors",
+    "calculation": "Nearest neighbors (k = 3): [Cat, Dog, Cat].\nVotes count: Cat = 2, Dog = 1.\nMajority label is Cat (2 out of 3).",
+    "explanation": "📐 Formula: k-NN Classification = Majority Vote among k nearest neighbors\n🔢 Calculation:\nNearest neighbors (k = 3): [Cat, Dog, Cat].\nVotes count: Cat = 2, Dog = 1.\nMajority label is Cat (2 out of 3)."
   },
   {
     "id": 62,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "What is the Euclidean distance between (0, 0) and (3, 4)?",
     "options": {
       "A": "25",
@@ -865,13 +925,16 @@
       "C": "5",
       "D": "1"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Euclidean Distance = √[(x_2 - x_1)^2 + (y_2 - y_1)^2]",
+    "calculation": "Between (0, 0) and (3, 4):\nd = √[(3 - 0)^2 + (4 - 0)^2] = √[3^2 + 4^2] = √[9 + 16] = √25 = 5",
+    "explanation": "📐 Formula: Euclidean Distance = √[(x_2 - x_1)^2 + (y_2 - y_1)^2]\n🔢 Calculation:\nBetween (0, 0) and (3, 4):\nd = √[(3 - 0)^2 + (4 - 0)^2] = √[3^2 + 4^2] = √[9 + 16] = √25 = 5"
   },
   {
     "id": 63,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "With two classes, an odd value of k (3, 5, 7) is preferred because:",
     "options": {
       "A": "It lowers bias to zero",
@@ -885,7 +948,7 @@
     "id": 64,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The 'curse of dimensionality' means that:",
     "options": {
       "A": "Labels become harder to collect",
@@ -899,7 +962,7 @@
     "id": 65,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A Support Vector Machine chooses the boundary that:",
     "options": {
       "A": "Uses the fewest input features",
@@ -913,7 +976,7 @@
     "id": 66,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In an SVM, support vectors are:",
     "options": {
       "A": "Points far away from the boundary",
@@ -927,7 +990,7 @@
     "id": 67,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In an SVM, the margin is:",
     "options": {
       "A": "The error on the test set",
@@ -941,7 +1004,7 @@
     "id": 68,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A soft-margin SVM:",
     "options": {
       "A": "Never allows any point in the margin",
@@ -955,7 +1018,7 @@
     "id": 69,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In an SVM, a small value of C gives:",
     "options": {
       "A": "An always curved boundary",
@@ -969,7 +1032,7 @@
     "id": 70,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "What is the main risk of a very large C in an SVM?",
     "options": {
       "A": "Overfitting",
@@ -983,7 +1046,7 @@
     "id": 71,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The main purpose of the kernel trick is to:",
     "options": {
       "A": "Separate curved data with a linear method",
@@ -997,7 +1060,7 @@
     "id": 72,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "In the kernel trick example, a new feature x^2 is added. What is x^2 for x = -2?",
     "options": {
       "A": "2",
@@ -1005,13 +1068,16 @@
       "C": "4",
       "D": "-4"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Feature Mapping φ(x) = x^2 (Polynomial Kernel Expansion)",
+    "calculation": "For x = -2:\nφ(-2) = (-2)^2 = 4",
+    "explanation": "📐 Formula: Feature Mapping φ(x) = x^2 (Polynomial Kernel Expansion)\n🔢 Calculation:\nFor x = -2:\nφ(-2) = (-2)^2 = 4"
   },
   {
     "id": 73,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which kernel is the usual first choice for curved (non-linear) data?",
     "options": {
       "A": "RBF (Gaussian)",
@@ -1025,7 +1091,7 @@
     "id": 74,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "100 patients: 95 healthy and 5 sick. A model says 'healthy' for everyone. What is its accuracy?",
     "options": {
       "A": "50%",
@@ -1033,13 +1099,16 @@
       "C": "100%",
       "D": "95%"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Accuracy = (Correct Predictions) / (Total Predictions)",
+    "calculation": "Dataset: 95 healthy + 5 sick = 100 total.\nModel predicts 'healthy' for all 100:\nCorrect = 95 (the healthy patients), Wrong = 5 (the sick patients).\nAccuracy = 95 / 100 = 0.95 = 95%",
+    "explanation": "📐 Formula: Accuracy = (Correct Predictions) / (Total Predictions)\n🔢 Calculation:\nDataset: 95 healthy + 5 sick = 100 total.\nModel predicts 'healthy' for all 100:\nCorrect = 95 (the healthy patients), Wrong = 5 (the sick patients).\nAccuracy = 95 / 100 = 0.95 = 95%"
   },
   {
     "id": 75,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "In the same case (model says 'healthy' for all 100), what is its recall for the sick class?",
     "options": {
       "A": "0.95",
@@ -1047,13 +1116,16 @@
       "C": "0",
       "D": "0.05"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Recall = TP / (TP + FN) = True Sick Detected / Total Sick",
+    "calculation": "Model predicted 'healthy' for all patients.\nTP (Sick correctly detected) = 0\nFN (Sick missed) = 5\nRecall = 0 / (0 + 5) = 0 / 5 = 0",
+    "explanation": "📐 Formula: Recall = TP / (TP + FN) = True Sick Detected / Total Sick\n🔢 Calculation:\nModel predicted 'healthy' for all patients.\nTP (Sick correctly detected) = 0\nFN (Sick missed) = 5\nRecall = 0 / (0 + 5) = 0 / 5 = 0"
   },
   {
     "id": 76,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A false negative is a case that is:",
     "options": {
       "A": "Healthy, but predicted sick",
@@ -1067,7 +1139,7 @@
     "id": 77,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A false positive is a case that is:",
     "options": {
       "A": "Sick, but predicted healthy",
@@ -1081,7 +1153,7 @@
     "id": 78,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "TP = 40, FN = 10, FP = 5, TN = 45. What is the accuracy?",
     "options": {
       "A": "0.80",
@@ -1089,13 +1161,16 @@
       "C": "0.85",
       "D": "0.89"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Accuracy = (TP + TN) / (TP + TN + FP + FN)",
+    "calculation": "Given: TP = 40, FN = 10, FP = 5, TN = 45\nTotal = 40 + 45 + 5 + 10 = 100\nAccuracy = (40 + 45) / 100 = 85 / 100 = 0.85",
+    "explanation": "📐 Formula: Accuracy = (TP + TN) / (TP + TN + FP + FN)\n🔢 Calculation:\nGiven: TP = 40, FN = 10, FP = 5, TN = 45\nTotal = 40 + 45 + 5 + 10 = 100\nAccuracy = (40 + 45) / 100 = 85 / 100 = 0.85"
   },
   {
     "id": 79,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "TP = 40, FN = 10, FP = 5, TN = 45. What is the precision?",
     "options": {
       "A": "0.89",
@@ -1103,13 +1178,16 @@
       "C": "0.85",
       "D": "0.80"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Precision = TP / (TP + FP)",
+    "calculation": "Given: TP = 40, FP = 5\nPrecision = 40 / (40 + 5) = 40 / 45 ≈ 0.8889 ≈ 0.89",
+    "explanation": "📐 Formula: Precision = TP / (TP + FP)\n🔢 Calculation:\nGiven: TP = 40, FP = 5\nPrecision = 40 / (40 + 5) = 40 / 45 ≈ 0.8889 ≈ 0.89"
   },
   {
     "id": 80,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "TP = 40, FN = 10, FP = 5, TN = 45. What is the recall?",
     "options": {
       "A": "0.85",
@@ -1117,13 +1195,16 @@
       "C": "0.80",
       "D": "0.40"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Recall = TP / (TP + FN)",
+    "calculation": "Given: TP = 40, FN = 10\nRecall = 40 / (40 + 10) = 40 / 50 = 0.80",
+    "explanation": "📐 Formula: Recall = TP / (TP + FN)\n🔢 Calculation:\nGiven: TP = 40, FN = 10\nRecall = 40 / (40 + 10) = 40 / 50 = 0.80"
   },
   {
     "id": 81,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Precision = 0.89 and recall = 0.80. What is the F1-score (rounded)?",
     "options": {
       "A": "0.84",
@@ -1131,13 +1212,16 @@
       "C": "0.71",
       "D": "0.85"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "F1-Score = 2 * (Precision * Recall) / (Precision + Recall)",
+    "calculation": "Given: Precision = 0.89, Recall = 0.80\nF1 = 2 * (0.89 * 0.80) / (0.89 + 0.80)\nF1 = 2 * 0.712 / 1.69 = 1.424 / 1.69 ≈ 0.8426 (rounded to 0.84)",
+    "explanation": "📐 Formula: F1-Score = 2 * (Precision * Recall) / (Precision + Recall)\n🔢 Calculation:\nGiven: Precision = 0.89, Recall = 0.80\nF1 = 2 * (0.89 * 0.80) / (0.89 + 0.80)\nF1 = 2 * 0.712 / 1.69 = 1.424 / 1.69 ≈ 0.8426 (rounded to 0.84)"
   },
   {
     "id": 82,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "For cancer screening, where missing a sick patient is the worst mistake, focus on:",
     "options": {
       "A": "Training error",
@@ -1151,7 +1235,7 @@
     "id": 83,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "An ensemble method:",
     "options": {
       "A": "Trains one very deep single model",
@@ -1165,7 +1249,7 @@
     "id": 84,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Five guesses are 300, 520, 410, 380 and 450. What is their average?",
     "options": {
       "A": "400",
@@ -1173,13 +1257,16 @@
       "C": "410",
       "D": "412"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Average = (Σ x) / n",
+    "calculation": "Values: [300, 520, 410, 380, 450]\nSum = 300 + 520 + 410 + 380 + 450 = 2060\nAverage = 2060 / 5 = 412",
+    "explanation": "📐 Formula: Average = (Σ x) / n\n🔢 Calculation:\nValues: [300, 520, 410, 380, 450]\nSum = 300 + 520 + 410 + 380 + 450 = 2060\nAverage = 2060 / 5 = 412"
   },
   {
     "id": 85,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Bootstrap sampling means picking rows:",
     "options": {
       "A": "Only from the top",
@@ -1193,7 +1280,7 @@
     "id": 86,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Bagging mainly reduces a model's:",
     "options": {
       "A": "Feature count",
@@ -1207,7 +1294,7 @@
     "id": 87,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In bagging, the models are trained:",
     "options": {
       "A": "In parallel, independently",
@@ -1221,7 +1308,7 @@
     "id": 88,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Compared with plain bagging, a Random Forest adds:",
     "options": {
       "A": "Extra weight on wrong points",
@@ -1235,7 +1322,7 @@
     "id": 89,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "A dataset has 16 features. Using the square-root rule, how many features does each split consider?",
     "options": {
       "A": "4",
@@ -1243,13 +1330,16 @@
       "C": "8",
       "D": "16"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "m = √p (Random Forest Split Feature Rule for Classification)",
+    "calculation": "Given total features p = 16:\nm = √16 = 4 features per split",
+    "explanation": "📐 Formula: m = √p (Random Forest Split Feature Rule for Classification)\n🔢 Calculation:\nGiven total features p = 16:\nm = √16 = 4 features per split"
   },
   {
     "id": 90,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Five trees vote Yes, Yes, No, Yes, No. What does the Random Forest predict?",
     "options": {
       "A": "No",
@@ -1257,13 +1347,16 @@
       "C": "Unknown",
       "D": "Yes"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Random Forest Ensemble Decision = Majority Vote",
+    "calculation": "Five tree votes: [Yes, Yes, No, Yes, No]\nVotes: Yes = 3, No = 2\nSince 3 > 2, the prediction is Yes.",
+    "explanation": "📐 Formula: Random Forest Ensemble Decision = Majority Vote\n🔢 Calculation:\nFive tree votes: [Yes, Yes, No, Yes, No]\nVotes: Yes = 3, No = 2\nSince 3 > 2, the prediction is Yes."
   },
   {
     "id": 91,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Roughly what share of rows is left out of each bootstrap sample (out-of-bag)?",
     "options": {
       "A": "About 37%",
@@ -1271,13 +1364,16 @@
       "C": "Exactly 50%",
       "D": "About 90%"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Out-of-Bag Share = (1 - 1/n)^n ≈ 1/e",
+    "calculation": "As n becomes large, the probability of a sample not being picked is 1/e ≈ 1 / 2.718 ≈ 36.8% (About 37%).",
+    "explanation": "📐 Formula: Out-of-Bag Share = (1 - 1/n)^n ≈ 1/e\n🔢 Calculation:\nAs n becomes large, the probability of a sample not being picked is 1/e ≈ 1 / 2.718 ≈ 36.8% (About 37%)."
   },
   {
     "id": 92,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Boosting trains its models:",
     "options": {
       "A": "Only on the rows of the test set",
@@ -1291,7 +1387,7 @@
     "id": 93,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "According to this course, boosting mainly reduces:",
     "options": {
       "A": "Variance",
@@ -1305,7 +1401,7 @@
     "id": 94,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In boosting, a 'weak learner' is often:",
     "options": {
       "A": "A k-NN model with k = 1",
@@ -1319,7 +1415,7 @@
     "id": 95,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "After each round, AdaBoost:",
     "options": {
       "A": "Raises the weights of wrong points",
@@ -1333,7 +1429,7 @@
     "id": 96,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "AdaBoost starts with 10 training points with equal weights. What is each weight?",
     "options": {
       "A": "1",
@@ -1341,13 +1437,16 @@
       "C": "0.1",
       "D": "10"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Initial Sample Weight w_i = 1 / N",
+    "calculation": "For N = 10 training instances:\nInitial weight = 1 / 10 = 0.1",
+    "explanation": "📐 Formula: Initial Sample Weight w_i = 1 / N\n🔢 Calculation:\nFor N = 10 training instances:\nInitial weight = 1 / 10 = 0.1"
   },
   {
     "id": 97,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A known weakness of AdaBoost is that it is:",
     "options": {
       "A": "Unable to use any decision trees",
@@ -1361,7 +1460,7 @@
     "id": 98,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In gradient boosting, each new tree learns to predict:",
     "options": {
       "A": "The residual (leftover error)",
@@ -1375,7 +1474,7 @@
     "id": 99,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The true price is 100 and the current prediction is 80. What is the residual?",
     "options": {
       "A": "20",
@@ -1383,13 +1482,16 @@
       "C": "180",
       "D": "80"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Residual = y_true - y_pred",
+    "calculation": "Given: y_true = 100, y_pred = 80\nResidual = 100 - 80 = 20",
+    "explanation": "📐 Formula: Residual = y_true - y_pred\n🔢 Calculation:\nGiven: y_true = 100, y_pred = 80\nResidual = 100 - 80 = 20"
   },
   {
     "id": 100,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The prediction is 80, the learning rate is 0.1 and the next tree predicts +20. What is the new prediction?",
     "options": {
       "A": "100",
@@ -1397,13 +1499,16 @@
       "C": "80.1",
       "D": "102"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "y_new = y_old + η * h(x) (Gradient Boosting Shrinkage Update)",
+    "calculation": "Given: y_old = 80, learning rate η = 0.1, tree prediction h(x) = +20\ny_new = 80 + (0.1 * 20) = 80 + 2 = 82",
+    "explanation": "📐 Formula: y_new = y_old + η * h(x) (Gradient Boosting Shrinkage Update)\n🔢 Calculation:\nGiven: y_old = 80, learning rate η = 0.1, tree prediction h(x) = +20\ny_new = 80 + (0.1 * 20) = 80 + 2 = 82"
   },
   {
     "id": 101,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Clustering means:",
     "options": {
       "A": "Learning actions from rewards",
@@ -1417,7 +1522,7 @@
     "id": 102,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In k-Means, k is:",
     "options": {
       "A": "The number of training rounds",
@@ -1431,7 +1536,7 @@
     "id": 103,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "What is the centroid of the points (2, 4), (4, 6) and (6, 8)?",
     "options": {
       "A": "(6, 8)",
@@ -1439,13 +1544,16 @@
       "C": "(2, 4)",
       "D": "(4, 6)"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Centroid = ( (Σ x) / n, (Σ y) / n )",
+    "calculation": "Points: (2, 4), (4, 6), (6, 8)\nx_mean = (2 + 4 + 6) / 3 = 12 / 3 = 4\ny_mean = (4 + 6 + 8) / 3 = 18 / 3 = 6\nCentroid = (4, 6)",
+    "explanation": "📐 Formula: Centroid = ( (Σ x) / n, (Σ y) / n )\n🔢 Calculation:\nPoints: (2, 4), (4, 6), (6, 8)\nx_mean = (2 + 4 + 6) / 3 = 12 / 3 = 4\ny_mean = (4 + 6 + 8) / 3 = 18 / 3 = 6\nCentroid = (4, 6)"
   },
   {
     "id": 104,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In the 'assign' step of k-Means:",
     "options": {
       "A": "Each point joins its nearest centre",
@@ -1459,7 +1567,7 @@
     "id": 105,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In the 'update' step of k-Means:",
     "options": {
       "A": "The number of clusters is doubled",
@@ -1473,7 +1581,7 @@
     "id": 106,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In k-Means, inertia is the:",
     "options": {
       "A": "Number of points in each cluster",
@@ -1487,7 +1595,7 @@
     "id": 107,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "k-Means stops when:",
     "options": {
       "A": "k reaches the value of 10",
@@ -1501,7 +1609,7 @@
     "id": 108,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "k-means++ improves k-Means by:",
     "options": {
       "A": "Placing all centres at random",
@@ -1515,7 +1623,7 @@
     "id": 109,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Inertia for k = 1 to 5 is 1000, 450, 150, 120, 105. Where is the elbow?",
     "options": {
       "A": "k = 5",
@@ -1523,13 +1631,16 @@
       "C": "k = 3",
       "D": "k = 1"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Elbow Method = Point of Maximum Curvature in Inertia vs k",
+    "calculation": "Inertia drops:\nk=1→2: drops by 550 (1000 - 450)\nk=2→3: drops by 300 (450 - 150)\nk=3→4: drops by only 30 (150 - 120)\nk=4→5: drops by only 15 (120 - 105)\nThe sharpest inflection point where drop levels off is at k = 3.",
+    "explanation": "📐 Formula: Elbow Method = Point of Maximum Curvature in Inertia vs k\n🔢 Calculation:\nInertia drops:\nk=1→2: drops by 550 (1000 - 450)\nk=2→3: drops by 300 (450 - 150)\nk=3→4: drops by only 30 (150 - 120)\nk=4→5: drops by only 15 (120 - 105)\nThe sharpest inflection point where drop levels off is at k = 3."
   },
   {
     "id": 110,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Agglomerative hierarchical clustering starts with:",
     "options": {
       "A": "k centres placed at random",
@@ -1543,7 +1654,7 @@
     "id": 111,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "DBSCAN can find clusters that have:",
     "options": {
       "A": "Only round shapes",
@@ -1557,7 +1668,7 @@
     "id": 112,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In DBSCAN, eps is:",
     "options": {
       "A": "The radius looked at around a point",
@@ -1571,7 +1682,7 @@
     "id": 113,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In DBSCAN, minPts is:",
     "options": {
       "A": "The neighbours needed to be crowded",
@@ -1585,7 +1696,7 @@
     "id": 114,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In DBSCAN, a core point:",
     "options": {
       "A": "Has no neighbours inside eps at all",
@@ -1599,7 +1710,7 @@
     "id": 115,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "minPts = 4. A point has 2 neighbours and no core point nearby. It is a:",
     "options": {
       "A": "Noise point",
@@ -1613,7 +1724,7 @@
     "id": 116,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In DBSCAN, a very large eps usually makes:",
     "options": {
       "A": "The model train much faster",
@@ -1627,7 +1738,7 @@
     "id": 117,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A Gaussian Mixture Model (GMM) gives cluster membership that is:",
     "options": {
       "A": "Always 50/50",
@@ -1641,7 +1752,7 @@
     "id": 118,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A Gaussian Mixture Model is learned using the:",
     "options": {
       "A": "CART algorithm",
@@ -1655,7 +1766,7 @@
     "id": 119,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In the E-step of the EM algorithm, we:",
     "options": {
       "A": "Find each point's share of each blob",
@@ -1669,7 +1780,7 @@
     "id": 120,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In the M-step of the EM algorithm, we:",
     "options": {
       "A": "Remove points that are noise",
@@ -1683,7 +1794,7 @@
     "id": 121,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In a dataset used to predict house prices, the column 'house price' is the:",
     "options": {
       "A": "Sample",
@@ -1697,7 +1808,7 @@
     "id": 122,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "One row of a dataset, such as one fruit with its colour, weight and shape, is called:",
     "options": {
       "A": "A model (pattern)",
@@ -1711,7 +1822,7 @@
     "id": 123,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "What kind of feedback does the learner get in supervised learning?",
     "options": {
       "A": "The correct answer for each example",
@@ -1725,7 +1836,7 @@
     "id": 124,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "In a typical train/test split, roughly what share of the data is used for training?",
     "options": {
       "A": "About 80%",
@@ -1733,13 +1844,16 @@
       "C": "About 5%",
       "D": "About 20%"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Standard Train/Test Ratio = 80% Train, 20% Test",
+    "calculation": "Conventionally, 80% (or ~0.8) of the dataset is allocated to training and 20% to testing.",
+    "explanation": "📐 Formula: Standard Train/Test Ratio = 80% Train, 20% Test\n🔢 Calculation:\nConventionally, 80% (or ~0.8) of the dataset is allocated to training and 20% to testing."
   },
   {
     "id": 125,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "'Garbage in, garbage out' describes which challenge?",
     "options": {
       "A": "Explainability",
@@ -1753,7 +1867,7 @@
     "id": 126,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which of these is NOT one of the three main learning paradigms?",
     "options": {
       "A": "Gradient learning",
@@ -1767,7 +1881,7 @@
     "id": 127,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In Pandas, a single column of a DataFrame is called a:",
     "options": {
       "A": "Vector",
@@ -1781,7 +1895,7 @@
     "id": 128,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In a Pandas DataFrame, a missing value is usually shown as:",
     "options": {
       "A": "Mode",
@@ -1795,7 +1909,7 @@
     "id": 129,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "What is the median of 3, 9, 1, 7, 5?",
     "options": {
       "A": "5",
@@ -1803,13 +1917,16 @@
       "C": "7",
       "D": "1"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Median = Middle value of sorted odd-length dataset",
+    "calculation": "Raw values: [3, 9, 1, 7, 5]\nSorted order: [1, 3, 5, 7, 9]\nThe central number (3rd element) is 5.",
+    "explanation": "📐 Formula: Median = Middle value of sorted odd-length dataset\n🔢 Calculation:\nRaw values: [3, 9, 1, 7, 5]\nSorted order: [1, 3, 5, 7, 9]\nThe central number (3rd element) is 5."
   },
   {
     "id": 130,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The marks 30, 45, 60, 75, 90 have a mean of 60. What is their variance?",
     "options": {
       "A": "2250",
@@ -1817,13 +1934,16 @@
       "C": "450",
       "D": "60"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Variance (σ^2) = (1 / n) * Σ (x_i - μ)^2",
+    "calculation": "Mean μ = 60. Values: [30, 45, 60, 75, 90]\nDeviations: [30-60, 45-60, 60-60, 75-60, 90-60] = [-30, -15, 0, 15, 30]\nSquared deviations = [900, 225, 0, 225, 900]\nSum = 900 + 225 + 0 + 225 + 900 = 2250\nVariance = 2250 / 5 = 450",
+    "explanation": "📐 Formula: Variance (σ^2) = (1 / n) * Σ (x_i - μ)^2\n🔢 Calculation:\nMean μ = 60. Values: [30, 45, 60, 75, 90]\nDeviations: [30-60, 45-60, 60-60, 75-60, 90-60] = [-30, -15, 0, 15, 30]\nSquared deviations = [900, 225, 0, 225, 900]\nSum = 900 + 225 + 0 + 225 + 900 = 2250\nVariance = 2250 / 5 = 450"
   },
   {
     "id": 131,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "1% of 10,000 people are sick and a test catches 90% of sick people. How many true positives are there?",
     "options": {
       "A": "100",
@@ -1831,13 +1951,16 @@
       "C": "585",
       "D": "495"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "True Positives = Total Population * Disease Prevalence * Test Sensitivity",
+    "calculation": "Sick population = 1% of 10,000 = 0.01 * 10,000 = 100 people.\nTest detection rate = 90% of sick.\nTrue Positives = 0.90 * 100 = 90",
+    "explanation": "📐 Formula: True Positives = Total Population * Disease Prevalence * Test Sensitivity\n🔢 Calculation:\nSick population = 1% of 10,000 = 0.01 * 10,000 = 100 people.\nTest detection rate = 90% of sick.\nTrue Positives = 0.90 * 100 = 90"
   },
   {
     "id": 132,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "A bag has 3 red and 7 blue balls. What is P(red)?",
     "options": {
       "A": "0.03",
@@ -1845,13 +1968,16 @@
       "C": "0.3",
       "D": "0.43"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "P(Red) = Number of Red Balls / Total Balls",
+    "calculation": "Total balls = 3 red + 7 blue = 10\nP(Red) = 3 / 10 = 0.3",
+    "explanation": "📐 Formula: P(Red) = Number of Red Balls / Total Balls\n🔢 Calculation:\nTotal balls = 3 red + 7 blue = 10\nP(Red) = 3 / 10 = 0.3"
   },
   {
     "id": 133,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Why are the errors squared when calculating MSE?",
     "options": {
       "A": "So that + and - errors don't cancel",
@@ -1865,7 +1991,7 @@
     "id": 134,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Line A has an MSE of 20 and line B has an MSE of 45 on the same data. Which statement is true?",
     "options": {
       "A": "MSE cannot compare two lines",
@@ -1879,7 +2005,7 @@
     "id": 135,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Multiple linear regression uses:",
     "options": {
       "A": "No features, only a bias term",
@@ -1893,7 +2019,7 @@
     "id": 136,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "For linear regression, a plot of the cost (MSE) against the weight w looks like:",
     "options": {
       "A": "A wave with many bottoms",
@@ -1907,7 +2033,7 @@
     "id": 137,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Three errors are 2, -2 and 4. What is the MSE?",
     "options": {
       "A": "24",
@@ -1915,13 +2041,16 @@
       "C": "4",
       "D": "8"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "MSE = (1 / n) * Σ (error_i)^2",
+    "calculation": "Errors = [2, -2, 4]\nSquared errors = [2^2, (-2)^2, 4^2] = [4, 4, 16]\nSum = 4 + 4 + 16 = 24\nMSE = 24 / 3 = 8",
+    "explanation": "📐 Formula: MSE = (1 / n) * Σ (error_i)^2\n🔢 Calculation:\nErrors = [2, -2, 4]\nSquared errors = [2^2, (-2)^2, 4^2] = [4, 4, 16]\nSum = 4 + 4 + 16 = 24\nMSE = 24 / 3 = 8"
   },
   {
     "id": 138,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Linear regression is used to predict:",
     "options": {
       "A": "Groups without labels",
@@ -1935,7 +2064,7 @@
     "id": 139,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Fitting a straight line to U-shaped data usually gives:",
     "options": {
       "A": "Zero training error",
@@ -1949,7 +2078,7 @@
     "id": 140,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which action usually helps to reduce underfitting?",
     "options": {
       "A": "Adding much stronger penalties",
@@ -1963,7 +2092,7 @@
     "id": 141,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In the plot of error against model complexity, the best model is where:",
     "options": {
       "A": "Both errors are highest",
@@ -1977,7 +2106,7 @@
     "id": 142,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "'Noise' in a dataset means:",
     "options": {
       "A": "The labels used during training",
@@ -1991,7 +2120,7 @@
     "id": 143,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Making a model more flexible usually:",
     "options": {
       "A": "Raises bias and lowers variance",
@@ -2005,7 +2134,7 @@
     "id": 144,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Why does more training data help against overfitting?",
     "options": {
       "A": "It removes the need for a test set",
@@ -2019,7 +2148,7 @@
     "id": 145,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The weights are 3 and -4. What is the Lasso penalty (before multiplying by lambda)?",
     "options": {
       "A": "25",
@@ -2027,13 +2156,16 @@
       "C": "-1",
       "D": "7"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Lasso Penalty (L1) = Σ |w_i| = |w_1| + |w_2|",
+    "calculation": "Given weights: w_1 = 3, w_2 = -4\nLasso penalty = |3| + |-4| = 3 + 4 = 7",
+    "explanation": "📐 Formula: Lasso Penalty (L1) = Σ |w_i| = |w_1| + |w_2|\n🔢 Calculation:\nGiven weights: w_1 = 3, w_2 = -4\nLasso penalty = |3| + |-4| = 3 + 4 = 7"
   },
   {
     "id": 146,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "A house is 2,500 sq ft. The mean size is 2,000 and the standard deviation is 500. What is its scaled value?",
     "options": {
       "A": "500",
@@ -2041,13 +2173,16 @@
       "C": "0.5",
       "D": "5"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "z = (x - μ) / σ (Z-score Standardization)",
+    "calculation": "Given: value x = 2500, mean μ = 2000, std σ = 500\nz = (2500 - 2000) / 500 = 500 / 500 = 1",
+    "explanation": "📐 Formula: z = (x - μ) / σ (Z-score Standardization)\n🔢 Calculation:\nGiven: value x = 2500, mean μ = 2000, std σ = 500\nz = (2500 - 2000) / 500 = 500 / 500 = 1"
   },
   {
     "id": 147,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Why should features be scaled before using Ridge or Lasso?",
     "options": {
       "A": "So gradient descent is not needed",
@@ -2061,7 +2196,7 @@
     "id": 148,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A method that combines the Ridge and Lasso penalties is called:",
     "options": {
       "A": "Softmax",
@@ -2075,7 +2210,7 @@
     "id": 149,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Lasso is usually the better choice when:",
     "options": {
       "A": "There are no features at all",
@@ -2089,7 +2224,7 @@
     "id": 150,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "When searching lambda over 0.01, 0.1, 1, 10, 100, each value is:",
     "options": {
       "A": "2 times the previous one",
@@ -2097,13 +2232,16 @@
       "C": "10 times the previous one",
       "D": "100 more than the previous one"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Geometric Progression Multiplier = λ_(i+1) / λ_i",
+    "calculation": "Values: [0.01, 0.1, 1, 10, 100]\n0.1 / 0.01 = 10\n1 / 0.1 = 10\n10 / 1 = 10\n100 / 10 = 10\nEach value is 10 times the previous one.",
+    "explanation": "📐 Formula: Geometric Progression Multiplier = λ_(i+1) / λ_i\n🔢 Calculation:\nValues: [0.01, 0.1, 1, 10, 100]\n0.1 / 0.01 = 10\n1 / 0.1 = 10\n10 / 1 = 10\n100 / 10 = 10\nEach value is 10 times the previous one."
   },
   {
     "id": 151,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "For a large positive z, sigmoid(z) is close to:",
     "options": {
       "A": "0",
@@ -2117,7 +2255,7 @@
     "id": 152,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Minimising log-loss is the same as:",
     "options": {
       "A": "Maximising the likelihood",
@@ -2131,7 +2269,7 @@
     "id": 153,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "A coin lands heads 7 times in 10 tosses. What is the maximum likelihood estimate of P(heads)?",
     "options": {
       "A": "0.7",
@@ -2139,13 +2277,16 @@
       "C": "0.3",
       "D": "0.5"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "p_MLE = (Number of Heads) / (Total Tosses)",
+    "calculation": "Heads = 7, Total tosses = 10\np_MLE = 7 / 10 = 0.7",
+    "explanation": "📐 Formula: p_MLE = (Number of Heads) / (Total Tosses)\n🔢 Calculation:\nHeads = 7, Total tosses = 10\np_MLE = 7 / 10 = 0.7"
   },
   {
     "id": 154,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "One-vs-Rest classification with 3 classes trains how many yes/no models?",
     "options": {
       "A": "1",
@@ -2153,13 +2294,16 @@
       "C": "2",
       "D": "6"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "Binary Models for One-vs-Rest = Number of Classes K",
+    "calculation": "For K = 3 classes, OvR trains 3 binary classifiers: (Class 1 vs Others), (Class 2 vs Others), and (Class 3 vs Others).",
+    "explanation": "📐 Formula: Binary Models for One-vs-Rest = Number of Classes K\n🔢 Calculation:\nFor K = 3 classes, OvR trains 3 binary classifiers: (Class 1 vs Others), (Class 2 vs Others), and (Class 3 vs Others)."
   },
   {
     "id": 155,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The true label is y = 0 and the model gives P(spam) = p. Which formula gives the log-loss?",
     "options": {
       "A": "log(p)",
@@ -2167,13 +2311,16 @@
       "C": "-log(1 - p)",
       "D": "-log(p)"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Log-Loss = -[y * log(p) + (1 - y) * log(1 - p)]",
+    "calculation": "For true label y = 0:\nLog-Loss = -[0 * log(p) + (1 - 0) * log(1 - p)] = -log(1 - p)",
+    "explanation": "📐 Formula: Log-Loss = -[y * log(p) + (1 - y) * log(1 - p)]\n🔢 Calculation:\nFor true label y = 0:\nLog-Loss = -[0 * log(p) + (1 - 0) * log(1 - p)] = -log(1 - p)"
   },
   {
     "id": 156,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A hospital lowers the threshold from 0.5 to 0.3. The model will now:",
     "options": {
       "A": "Ignore the probability values",
@@ -2187,7 +2334,7 @@
     "id": 157,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In a decision tree, a leaf node:",
     "options": {
       "A": "Asks the first question",
@@ -2201,7 +2348,7 @@
     "id": 158,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "A group has 8 'Play' and 0 'Don't play' days. What is its Gini impurity?",
     "options": {
       "A": "0.25",
@@ -2209,13 +2356,16 @@
       "C": "1",
       "D": "0.5"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "Gini Impurity = 1 - Σ (p_i)^2",
+    "calculation": "Total = 8 days (8 Play, 0 Don't).\np(Play) = 8/8 = 1.0, p(Don't) = 0/8 = 0.0\nGini = 1 - (1.0^2 + 0.0^2) = 1 - 1 = 0",
+    "explanation": "📐 Formula: Gini Impurity = 1 - Σ (p_i)^2\n🔢 Calculation:\nTotal = 8 days (8 Play, 0 Don't).\np(Play) = 8/8 = 1.0, p(Don't) = 0/8 = 0.0\nGini = 1 - (1.0^2 + 0.0^2) = 1 - 1 = 0"
   },
   {
     "id": 159,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In cost-complexity pruning, a bigger ccp_alpha gives:",
     "options": {
       "A": "A smaller tree",
@@ -2229,7 +2379,7 @@
     "id": 160,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Do decision trees need feature scaling?",
     "options": {
       "A": "Yes, always",
@@ -2243,7 +2393,7 @@
     "id": 161,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "8 days (4 Play, 4 Don't) are split into two pure groups of 4. What is the information gain?",
     "options": {
       "A": "1",
@@ -2251,13 +2401,16 @@
       "C": "0",
       "D": "4"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Information Gain = Entropy(Parent) - Weighted Child Entropy",
+    "calculation": "Parent: 4 Play, 4 Don't -> p = 0.5, 0.5 -> Entropy = -2 * (0.5 * log2(0.5)) = 1.0 bit.\nChildren are two pure groups of 4 (Entropy = 0 each).\nInformation Gain = 1.0 - [ (4/8)*0 + (4/8)*0 ] = 1.0 - 0 = 1",
+    "explanation": "📐 Formula: Information Gain = Entropy(Parent) - Weighted Child Entropy\n🔢 Calculation:\nParent: 4 Play, 4 Don't -> p = 0.5, 0.5 -> Entropy = -2 * (0.5 * log2(0.5)) = 1.0 bit.\nChildren are two pure groups of 4 (Entropy = 0 each).\nInformation Gain = 1.0 - [ (4/8)*0 + (4/8)*0 ] = 1.0 - 0 = 1"
   },
   {
     "id": 162,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "What is the Manhattan distance between (1, 2) and (4, 6)?",
     "options": {
       "A": "12",
@@ -2265,13 +2418,16 @@
       "C": "7",
       "D": "25"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Manhattan Distance (L1) = |x_1 - x_2| + |y_1 - y_2|",
+    "calculation": "Between (1, 2) and (4, 6):\nd = |1 - 4| + |2 - 6| = |-3| + |-4| = 3 + 4 = 7",
+    "explanation": "📐 Formula: Manhattan Distance (L1) = |x_1 - x_2| + |y_1 - y_2|\n🔢 Calculation:\nBetween (1, 2) and (4, 6):\nd = |1 - 4| + |2 - 6| = |-3| + |-4| = 3 + 4 = 7"
   },
   {
     "id": 163,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "What is the main risk of using k = 1 in k-NN?",
     "options": {
       "A": "Overfitting",
@@ -2285,7 +2441,7 @@
     "id": 164,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which of these models needs feature scaling the most?",
     "options": {
       "A": "Decision tree",
@@ -2299,7 +2455,7 @@
     "id": 165,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The 3 nearest houses cost 50, 60 and 70 lakh. What price does k-NN (k = 3) predict?",
     "options": {
       "A": "70 lakh",
@@ -2307,13 +2463,16 @@
       "C": "180 lakh",
       "D": "60 lakh"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "k-NN Regression Prediction = (1 / k) * Σ y_i",
+    "calculation": "Nearest house prices: [50, 60, 70]\nPrediction = (50 + 60 + 70) / 3 = 180 / 3 = 60 lakh",
+    "explanation": "📐 Formula: k-NN Regression Prediction = (1 / k) * Σ y_i\n🔢 Calculation:\nNearest house prices: [50, 60, 70]\nPrediction = (50 + 60 + 70) / 3 = 180 / 3 = 60 lakh"
   },
   {
     "id": 166,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Person A: age 25, salary 50,000. Person B: age 55, salary 51,000. Without scaling, which feature dominates their distance?",
     "options": {
       "A": "Neither",
@@ -2327,7 +2486,7 @@
     "id": 167,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "With thousands of features, such as word counts, which kernel should you try first?",
     "options": {
       "A": "Sigmoid",
@@ -2341,7 +2500,7 @@
     "id": 168,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In the RBF kernel, a very large gamma gives:",
     "options": {
       "A": "No change at all to the boundary",
@@ -2355,7 +2514,7 @@
     "id": 169,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Before training an SVM, the features should be:",
     "options": {
       "A": "Scaled",
@@ -2369,7 +2528,7 @@
     "id": 170,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "A training point far away from the margin (not a support vector) is moved a little. The boundary:",
     "options": {
       "A": "Disappears",
@@ -2383,7 +2542,7 @@
     "id": 171,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "How does C in an SVM compare with lambda in Ridge?",
     "options": {
       "A": "C has no link to regularization",
@@ -2397,7 +2556,7 @@
     "id": 172,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Blue points sit in the centre and orange points form a ring around them. The best boundary shape is:",
     "options": {
       "A": "A straight line",
@@ -2411,7 +2570,7 @@
     "id": 173,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "For a spam filter, where hiding a real email is the worst mistake, focus on:",
     "options": {
       "A": "Inertia",
@@ -2425,7 +2584,7 @@
     "id": 174,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Lowering the decision threshold from 0.5 to 0.3 usually makes:",
     "options": {
       "A": "Both precision and recall go up",
@@ -2439,7 +2598,7 @@
     "id": 175,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "An AUC of 0.5 means the model is:",
     "options": {
       "A": "Badly overfitting",
@@ -2453,7 +2612,7 @@
     "id": 176,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "5-fold cross-validation gives scores 0.82, 0.85, 0.80, 0.84 and 0.84. What is the average score?",
     "options": {
       "A": "0.85",
@@ -2461,13 +2620,16 @@
       "C": "0.80",
       "D": "0.83"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Average Score = (Σ Score_i) / k",
+    "calculation": "Folds: [0.82, 0.85, 0.80, 0.84, 0.84]\nSum = 0.82 + 0.85 + 0.80 + 0.84 + 0.84 = 4.15\nAverage = 4.15 / 5 = 0.83",
+    "explanation": "📐 Formula: Average Score = (Σ Score_i) / k\n🔢 Calculation:\nFolds: [0.82, 0.85, 0.80, 0.84, 0.84]\nSum = 0.82 + 0.85 + 0.80 + 0.84 + 0.84 = 4.15\nAverage = 4.15 / 5 = 0.83"
   },
   {
     "id": 177,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Stratified k-fold cross-validation:",
     "options": {
       "A": "Keeps the class mix the same per fold",
@@ -2481,7 +2643,7 @@
     "id": 178,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "GridSearchCV tries 3 values of C and 2 kernels with 5-fold cross-validation. How many trainings is that?",
     "options": {
       "A": "11",
@@ -2489,13 +2651,16 @@
       "C": "6",
       "D": "30"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Total Model Fits = (Number of Grid Combinations) * (CV Folds)",
+    "calculation": "Parameter combinations: 3 values of C * 2 kernels = 6 combinations.\nCross-validation: 5 folds.\nTotal model training fits = 6 * 5 = 30",
+    "explanation": "📐 Formula: Total Model Fits = (Number of Grid Combinations) * (CV Folds)\n🔢 Calculation:\nParameter combinations: 3 values of C * 2 kernels = 6 combinations.\nCross-validation: 5 folds.\nTotal model training fits = 6 * 5 = 30"
   },
   {
     "id": 179,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The out-of-bag (OOB) score of a Random Forest works like:",
     "options": {
       "A": "A free validation score",
@@ -2509,7 +2674,7 @@
     "id": 180,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "In a Random Forest, the feature importance scores add up to:",
     "options": {
       "A": "1",
@@ -2517,13 +2682,16 @@
       "C": "The tree count",
       "D": "100"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Σ Feature Importance = 1.0",
+    "calculation": "In Random Forest (MDI/Gini importance), the relative importances of all features are normalized so they sum up to 1 (or 100%).",
+    "explanation": "📐 Formula: Σ Feature Importance = 1.0\n🔢 Calculation:\nIn Random Forest (MDI/Gini importance), the relative importances of all features are normalized so they sum up to 1 (or 100%)."
   },
   {
     "id": 181,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Adding more trees to a Random Forest usually:",
     "options": {
       "A": "Makes each tree much deeper",
@@ -2537,7 +2705,7 @@
     "id": 182,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Three trees predict 10, 14 and 12. What does the Random Forest (regression) predict?",
     "options": {
       "A": "12",
@@ -2545,13 +2713,16 @@
       "C": "36",
       "D": "14"
     },
-    "answer": "A"
+    "answer": "A",
+    "formula": "Ensemble Regression Prediction = (1 / n) * Σ y_tree_i",
+    "calculation": "Predictions of 3 trees: [10, 14, 12]\nPrediction = (10 + 14 + 12) / 3 = 36 / 3 = 12",
+    "explanation": "📐 Formula: Ensemble Regression Prediction = (1 / n) * Σ y_tree_i\n🔢 Calculation:\nPredictions of 3 trees: [10, 14, 12]\nPrediction = (10 + 14 + 12) / 3 = 36 / 3 = 12"
   },
   {
     "id": 183,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Does a Random Forest need feature scaling?",
     "options": {
       "A": "No",
@@ -2565,7 +2736,7 @@
     "id": 184,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Averaging many models that are all too simple cannot fix:",
     "options": {
       "A": "High variance",
@@ -2579,7 +2750,7 @@
     "id": 185,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "If you make the learning rate smaller in gradient boosting, you usually need:",
     "options": {
       "A": "More trees",
@@ -2593,7 +2764,7 @@
     "id": 186,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In gradient boosting, adding far too many trees:",
     "options": {
       "A": "Can cause overfitting",
@@ -2607,7 +2778,7 @@
     "id": 187,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "LightGBM grows its trees:",
     "options": {
       "A": "Level-wise",
@@ -2621,7 +2792,7 @@
     "id": 188,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which is a feature of XGBoost?",
     "options": {
       "A": "Uses only one CPU core",
@@ -2635,7 +2806,7 @@
     "id": 189,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which ensemble is a safe first try that works well with little tuning?",
     "options": {
       "A": "LightGBM",
@@ -2649,7 +2820,7 @@
     "id": 190,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "The true value is 50 and the current prediction is 40. What does the next boosting tree try to learn?",
     "options": {
       "A": "40",
@@ -2657,13 +2828,16 @@
       "C": "50",
       "D": "10"
     },
-    "answer": "D"
+    "answer": "D",
+    "formula": "Residual (Target for Next Boosting Tree) = y_true - y_pred",
+    "calculation": "Given: true value = 50, current prediction = 40\nResidual to learn = 50 - 40 = 10",
+    "explanation": "📐 Formula: Residual (Target for Next Boosting Tree) = y_true - y_pred\n🔢 Calculation:\nGiven: true value = 50, current prediction = 40\nResidual to learn = 50 - 40 = 10"
   },
   {
     "id": 191,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Single linkage measures the distance between two groups using:",
     "options": {
       "A": "Their two farthest points",
@@ -2677,7 +2851,7 @@
     "id": 192,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Cutting a dendrogram lower down gives:",
     "options": {
       "A": "More, smaller clusters",
@@ -2691,7 +2865,7 @@
     "id": 193,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "The default linkage for agglomerative clustering in scikit-learn is:",
     "options": {
       "A": "Single",
@@ -2705,7 +2879,7 @@
     "id": 194,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Which method needs the number of clusters to be chosen before it starts?",
     "options": {
       "A": "DBSCAN",
@@ -2719,7 +2893,7 @@
     "id": 195,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "What is the centroid of the points (1, 2), (3, 4) and (5, 6)?",
     "options": {
       "A": "(1, 2)",
@@ -2727,13 +2901,16 @@
       "C": "(3, 4)",
       "D": "(5, 6)"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "Centroid = ( (Σ x) / n, (Σ y) / n )",
+    "calculation": "Points: (1, 2), (3, 4), (5, 6)\nx_mean = (1 + 3 + 5) / 3 = 9 / 3 = 3\ny_mean = (2 + 4 + 6) / 3 = 12 / 3 = 4\nCentroid = (3, 4)",
+    "explanation": "📐 Formula: Centroid = ( (Σ x) / n, (Σ y) / n )\n🔢 Calculation:\nPoints: (1, 2), (3, 4), (5, 6)\nx_mean = (1 + 3 + 5) / 3 = 9 / 3 = 3\ny_mean = (2 + 4 + 6) / 3 = 12 / 3 = 4\nCentroid = (3, 4)"
   },
   {
     "id": 196,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Sensor readings have mean 50 and standard deviation 5. What is the z-score of a reading of 70?",
     "options": {
       "A": "14",
@@ -2741,13 +2918,16 @@
       "C": "4",
       "D": "20"
     },
-    "answer": "C"
+    "answer": "C",
+    "formula": "z = (x - μ) / σ",
+    "calculation": "Given: value x = 70, mean μ = 50, std σ = 5\nz = (70 - 50) / 5 = 20 / 5 = 4",
+    "explanation": "📐 Formula: z = (x - μ) / σ\n🔢 Calculation:\nGiven: value x = 70, mean μ = 50, std σ = 5\nz = (70 - 50) / 5 = 20 / 5 = 4"
   },
   {
     "id": 197,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "calculation",
     "question": "Mean = 100, standard deviation = 10, rule: anomaly if |z| > 3. Is a value of 135 an anomaly?",
     "options": {
       "A": "No, because z = 1.35",
@@ -2755,13 +2935,16 @@
       "C": "No, because z = 3.5",
       "D": "Yes, because z = 35"
     },
-    "answer": "B"
+    "answer": "B",
+    "formula": "z = (x - μ) / σ ; Anomaly condition: |z| > 3",
+    "calculation": "Given: value x = 135, mean μ = 100, std σ = 10\nz = (135 - 100) / 10 = 35 / 10 = 3.5\nSince |3.5| > 3, it is an anomaly (Option B).",
+    "explanation": "📐 Formula: z = (x - μ) / σ ; Anomaly condition: |z| > 3\n🔢 Calculation:\nGiven: value x = 135, mean μ = 100, std σ = 10\nz = (135 - 100) / 10 = 35 / 10 = 3.5\nSince |3.5| > 3, it is an anomaly (Option B)."
   },
   {
     "id": 198,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Moon-shaped clusters with a few outliers are best handled by:",
     "options": {
       "A": "Linear regression",
@@ -2775,7 +2958,7 @@
     "id": 199,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "Anomaly detection is usually unsupervised because:",
     "options": {
       "A": "Labelled anomaly examples are rare",
@@ -2789,7 +2972,7 @@
     "id": 200,
     "topicCode": "ML",
     "topic": "Machine Learning",
-    "type": "ml",
+    "type": "theory",
     "question": "In a Gaussian Mixture Model, the covariance of a blob describes its:",
     "options": {
       "A": "Share of points",

@@ -938,6 +938,7 @@ BASE_CSS = '''
       word-break: break-word;
       overflow-wrap: anywhere;
       padding-left: 0.1rem;
+      white-space: pre-line;
     }
 
     /* Focus Mode Container */
@@ -1317,6 +1318,14 @@ def generate_page(config):
           <button class="btn-filter-pill" data-filter="wrong">Incorrect</button>
           <button class="btn-filter-pill" data-filter="correct">Correct</button>
           <button class="btn-filter-pill" data-filter="bookmarked">⭐ Starred</button>'''
+    elif code == 'ML':
+        filter_pills_html = '''          <button class="btn-filter-pill active" data-filter="all">All (200)</button>
+          <button class="btn-filter-pill" data-filter="calc">🧮 Numerical (61)</button>
+          <button class="btn-filter-pill" data-filter="theory">📖 Theory (139)</button>
+          <button class="btn-filter-pill" data-filter="unsolved">Unsolved</button>
+          <button class="btn-filter-pill" data-filter="wrong">Incorrect</button>
+          <button class="btn-filter-pill" data-filter="correct">Correct</button>
+          <button class="btn-filter-pill" data-filter="bookmarked">⭐ Starred</button>'''
     else:
         filter_pills_html = f'''          <button class="btn-filter-pill active" data-filter="all">All ({total_q})</button>
           <button class="btn-filter-pill" data-filter="unsolved">Unsolved</button>
@@ -1324,7 +1333,7 @@ def generate_page(config):
           <button class="btn-filter-pill" data-filter="correct">Correct</button>
           <button class="btn-filter-pill" data-filter="bookmarked">⭐ Starred</button>'''
 
-    type_label_js = "q.type === 'calculation' ? '🧮 Numerical' : '📖 Conceptual'" if code == 'ANN' else ("q.type === 'calculation' ? '🧮 Calc' : '📖 Theory'" if code == 'DV' else f"'{code}'")
+    type_label_js = "q.type === 'calculation' ? '🧮 Numerical' : '📖 Conceptual'" if code == 'ANN' else ("q.type === 'calculation' ? '🧮 Numerical' : '📖 Theory'" if code == 'ML' else ("q.type === 'calculation' ? '🧮 Calc' : '📖 Theory'" if code == 'DV' else f"'{code}'"))
 
     page_html = f'''<!DOCTYPE html>
 <html lang="en">
@@ -2005,7 +2014,9 @@ def generate_page(config):
         const footer = document.createElement('div');
         footer.className = 'card-footer';
 
-        const solText = q.calculation || q.explanation;
+        const solText = (q.formula && q.calculation)
+          ? `📐 Formula: ${{q.formula}}\n🔢 Calculation:\n${{q.calculation}}`
+          : (q.calculation || q.explanation || '');
 
         if (isRevision) {{
           const msg = document.createElement('div');
@@ -2541,7 +2552,7 @@ ml_config = {
     "topic_info": ml_topic_info,
     "mcqs": ml_mcqs,
     "prefix": "ml_",
-    "has_calc": False,
+    "has_calc": True,
     "has_topic_wise_toggle": True
 }
 

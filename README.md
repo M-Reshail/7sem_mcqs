@@ -8,7 +8,7 @@ A clean, mobile-friendly MCQ practice app for 7th semester subjects. No framewor
 |---------|------|------|--------|-------------|
 | 📊 Data Visualization | `index.html` | 300 | 23 topics (W1–W6) | Theory / Calculation |
 | 🤖 Natural Language Processing | `nlp.html` | 200 | 8 lectures (L1–L8) | — |
-| 🧠 Machine Learning | `ml.html` | 200 | 1 module | — |
+| 🧠 Machine Learning | `ml.html` | 200 | 23 topics (T01–T23) | Theory / Numerical |
 | 🔬 Artificial Neural Networks | `ann.html` | 200 | 20 topics (T01–T20) | Conceptual / Numerical |
 
 **Total: 900 MCQs**
