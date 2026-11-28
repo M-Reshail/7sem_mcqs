@@ -864,9 +864,22 @@ BASE_CSS = '''
       min-width: 0;
       box-sizing: border-box;
     }
-    .option-btn:hover:not(:disabled) {
+    .options-grid:not(.answered) .option-btn:hover:not(:disabled) {
       border-color: var(--option-hover-border);
       background: var(--option-hover-bg);
+    }
+    .options-grid.answered .option-btn,
+    .option-btn:disabled {
+      cursor: default;
+      pointer-events: none;
+    }
+    .option-btn:disabled {
+      color: inherit;
+    }
+    .options-grid.answered .option-btn .option-text,
+    .option-btn:disabled .option-text {
+      pointer-events: auto;
+      user-select: text;
     }
     .option-letter {
       width: 26px;
@@ -1972,7 +1985,7 @@ def generate_page(config):
 
       // Options (A, B, C, D)
       const optionsContainer = document.createElement('div');
-      optionsContainer.className = 'options-grid';
+      optionsContainer.className = isRevealed ? 'options-grid answered' : 'options-grid';
 
       const optKeys = ['A', 'B', 'C', 'D'];
       optKeys.forEach(key => {{
@@ -1994,11 +2007,14 @@ def generate_page(config):
         optBtn.appendChild(textSpan);
 
         if (isRevision) {{
+          optBtn.disabled = true;
           optBtn.style.cursor = 'default';
           if (state.isHighlightAnswers && key === q.answer) {{
             optBtn.classList.add('revealed-correct');
           }}
         }} else if (isRevealed) {{
+          optBtn.disabled = true;
+          optBtn.style.cursor = 'default';
           if (key === userAns && isCorrect) {{
             optBtn.classList.add('selected-correct');
           }} else if (key === userAns && !isCorrect) {{
